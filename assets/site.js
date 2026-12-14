@@ -105,7 +105,7 @@
   /* ---------- Validazione dei link affiliati ---------- */
   function checkAffiliateUrl(raw) {
     const value = String(raw || "").trim();
-    if (!value) return { ok: false, reason: "missing" };
+    if (!value || value === "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21") return { ok: false, reason: "missing" };
     let url;
     try {
       url = new URL(value);
@@ -113,6 +113,8 @@
       return { ok: false, reason: "invalid" };
     }
     if (url.protocol !== "https:" && url.protocol !== "http:") return { ok: false, reason: "invalid" };
+    if (!/(^|\.)amazon\.it$/i.test(url.hostname)) return { ok: false, reason: "invalid" };
+    if (url.searchParams.get("tag") !== "pratosmart-21") return { ok: false, reason: "invalid" };
     return { ok: true, href: url.href };
   }
 
@@ -121,13 +123,13 @@
     if (reason === "missing") {
       return "Link affiliato mancante: compila il campo \"affiliateUrl\" del prodotto \"" + id + "\" in assets/products.js.";
     }
-    return "Il campo \"affiliateUrl\" del prodotto \"" + id + "\" non contiene un indirizzo valido: deve iniziare con https://";
+    return "Il campo \"affiliateUrl\" del prodotto \"" + id + "\" deve essere un URL Amazon.it HTTPS con il parametro tag=pratosmart-21.";
   }
 
   /* ---------- Validazione degli URL delle immagini ---------- */
   function getSafeImageUrl(raw) {
     const value = String(raw || "").trim();
-    if (!value) return null;
+    if (!value || value === "INSERISCI_URL_IMMAGINE") return null;
     const isAbsolute = /^([a-z][a-z0-9+.-]*:|\/\/)/i.test(value);
     try {
       const url = new URL(value, document.baseURI);
@@ -138,16 +140,8 @@
     }
   }
 
-  const MAX_IMAGES = 3;
-
   function getProductImages(product) {
-    const list = (Array.isArray(product.images) ? product.images : []).concat(product.imageUrl || []);
-    const seen = new Set();
-    return list.map(getSafeImageUrl).filter(function (url) {
-      if (!url || seen.has(url)) return false;
-      seen.add(url);
-      return true;
-    }).slice(0, MAX_IMAGES);
+    return [getSafeImageUrl(product.imageUrl)].filter(Boolean);
   }
 
   /* ---------- Elementi di base (solo metodi DOM sicuri) ---------- */
@@ -1240,11 +1234,10 @@
       if (!getCategory(p.category)) console.warn(where + ": la categoria \"" + p.category + "\" non esiste in CATEGORIES.");
       const check = checkAffiliateUrl(p.affiliateUrl);
       if (!check.ok) console.warn(where + ": " + affiliateErrorMessage(p, check.reason));
-      (Array.isArray(p.images) ? p.images : []).forEach(function (url, k) {
-        if (String(url || "").trim() && !getSafeImageUrl(url)) {
-          console.warn(where + ": la foto " + (k + 1) + " non è un indirizzo valido (usa https:// o un percorso locale).");
-        }
-      });
+      const imageUrl = getSafeImageUrl(p.imageUrl);
+      if (String(p.imageUrl || "").trim() && p.imageUrl !== "INSERISCI_URL_IMMAGINE" && !imageUrl) {
+        console.warn(where + ": il campo imageUrl non è un indirizzo valido (usa https://).");
+      }
       if (isRobot(p)) {
         if (!toPositiveNumber(getSpecs(p).area)) console.warn(where + ": manca specs.area (superficie in m²). Il quiz userà la categoria.");
         if (p.budget && BUDGET_TIERS.indexOf(p.budget) < 0) console.warn(where + ": budget deve essere \"base\", \"medio\" o \"alto\".");

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://IL-TUO-DOMINIO.it/sitemap.xml
+Sitemap: https://pratosmart.vercel.app/sitemap.xml

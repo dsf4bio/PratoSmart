@@ -44,9 +44,8 @@
    - idealFor     → "Ideale se…": 1–3 situazioni in cui è una buona scelta
    - notFor       → "Lascia perdere se…": 1–2 limiti onesti (aumentano la fiducia)
    - affiliateUrl → il TUO link affiliato (https://...)
-   - images       → fino a 3 foto. La prima è la principale.
-                    Usa preferibilmente le immagini fornite da SiteStripe di Amazon.
-                    Lascia "" le foto che non hai: vengono ignorate.
+   - imageUrl     → UNA sola foto reale, preferibilmente fornita da Amazon/SiteStripe.
+                    Lascia il placeholder se non ce l'hai: non verrà mostrata una foto falsa.
 
    I dati qui sotto sono ESEMPI: sostituiscili con i robot reali e verifica
    che testi e dati corrispondano al modello scelto.
@@ -65,12 +64,8 @@ const products = [
     benefits: ["Ingombro ridotto, facile da riporre", "Programmazione degli orari di taglio", "Rientro automatico alla base di ricarica"],
     idealFor: ["Hai un prato piccolo e regolare", "Vuoi spendere il giusto"],
     notFor: ["Il tuo prato supera i 500 m²", "Non vuoi posare il filo perimetrale"],
-    affiliateUrl: "https://link.amazon/B04JUBOqt",
-    images: [
-      "https://m.media-amazon.com/images/I/91eUJ5kU2TL._AC_SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/81kS0m3AKoL._AC_SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/91lebOIaLoL._AC_SL1500_.jpg"
-    ]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-app-piccoli",
@@ -84,8 +79,8 @@ const products = [
     benefits: ["Controllo da app", "Altezza di taglio regolabile", "Avvisi sullo stato del robot"],
     idealFor: ["Vuoi gestire tutto dallo smartphone", "Il prato è piccolo"],
     notFor: ["Il Wi-Fi non arriva in giardino"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-silenzioso-piccoli",
@@ -99,8 +94,8 @@ const products = [
     benefits: ["Adatto a spazi contenuti", "Funzionamento programmabile", "Lame facili da sostituire"],
     idealFor: ["Hai vicini di casa a pochi metri", "Vuoi un robot discreto"],
     notFor: ["Il terreno ha forti pendenze"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-wifi-medi",
@@ -114,8 +109,8 @@ const products = [
     benefits: ["Connessione Wi-Fi e app dedicata", "Gestione degli orari settimanali", "Sensori per aggirare gli ostacoli"],
     idealFor: ["Hai un prato con aiuole e alberi", "Vuoi programmare tutto dall'app"],
     notFor: ["Il Wi-Fi di casa non copre il giardino"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-pendenze-medi",
@@ -129,8 +124,8 @@ const products = [
     benefits: ["Ruote con buona aderenza", "Pensato per terreni non piani", "Programmazione da app o da pannello"],
     idealFor: ["Il giardino ha salite e dislivelli"],
     notFor: ["Il prato è in piano: puoi spendere meno"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-sensore-pioggia-medi",
@@ -144,8 +139,8 @@ const products = [
     benefits: ["Sensore pioggia", "Rientro automatico alla base", "Taglio regolare durante la stagione"],
     idealFor: ["Vivi in una zona piovosa", "Vuoi un robot che si gestisca da solo"],
     notFor: ["Ti serve gestire più zone separate"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-grandi-superfici",
@@ -159,8 +154,8 @@ const products = [
     benefits: ["Adatto a superfici estese", "Batteria pensata per sessioni lunghe", "Gestione di più zone"],
     idealFor: ["Hai un prato molto ampio"],
     notFor: ["Il giardino è piccolo: paghi capacità che non usi"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-4wd-grandi",
@@ -174,8 +169,8 @@ const products = [
     benefits: ["Trazione integrale", "Pensato per terreni irregolari", "Struttura robusta"],
     idealFor: ["Il terreno è irregolare o molto in pendenza", "Il giardino è grande e articolato"],
     notFor: ["Il prato è piccolo e in piano"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-multizona-grandi",
@@ -189,8 +184,8 @@ const products = [
     benefits: ["Gestione di più zone di taglio", "Programmazione per singola area", "Controllo da app"],
     idealFor: ["Il giardino è diviso in più aree"],
     notFor: ["Hai un unico prato piccolo"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-rtk-senza-filo",
@@ -204,8 +199,8 @@ const products = [
     benefits: ["Nessun filo perimetrale da posare", "Confini e zone definiti da app", "Taglio a linee ordinate"],
     idealFor: ["Non vuoi posare il filo perimetrale", "Vuoi un taglio a strisce ordinate"],
     notFor: ["Il prato è coperto da alberi fitti o vicino a muri alti (il segnale satellitare può soffrirne)"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-visione-senza-filo",
@@ -219,8 +214,8 @@ const products = [
     benefits: ["Riconoscimento visivo degli ostacoli", "Installazione semplificata", "Gestione da app"],
     idealFor: ["Il giardino ha molti ostacoli", "Vuoi un'installazione rapida"],
     notFor: ["Il prato non ha bordi ben definiti"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "robot-mappatura-senza-filo",
@@ -234,8 +229,8 @@ const products = [
     benefits: ["Mappa del giardino nell'app", "Zone vietate impostabili", "Aggiornamenti tramite app"],
     idealFor: ["Vuoi escludere aiuole e orto dall'app"],
     notFor: ["Preferisci un robot senza app"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "garage-robot",
@@ -245,8 +240,8 @@ const products = [
     tags: [],
     description: "Una copertura per la base di ricarica che ripara il robot da sole e pioggia e lo rende più ordinato da vedere in giardino.",
     benefits: ["Protegge da sole e pioggia", "Si monta sopra la base", "Verifica la compatibilità con il tuo modello"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "lame-ricambio",
@@ -256,8 +251,8 @@ const products = [
     tags: [],
     description: "Lame affilate aiutano a ottenere un taglio più pulito. Scegli il set compatibile con la marca e il modello del tuo robot.",
     benefits: ["Per un taglio più netto", "Confezione con più lame", "Controlla la compatibilità"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "kit-filo-perimetrale",
@@ -267,8 +262,8 @@ const products = [
     tags: [],
     description: "Per installare o ampliare il perimetro di lavoro dei robot con filo: utile anche per riparazioni o per aggiungere nuove zone.",
     benefits: ["Filo e picchetti di fissaggio", "Utile per ampliare il perimetro", "Verifica la compatibilità"],
-    affiliateUrl: "",
-    images: ["", "", ""]
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
   }
 ];
 

@@ -21,10 +21,10 @@ python3 _sorgente/genera_sito.py
 
 ## Prima di pubblicare
 
-1. Compila `affiliateUrl`, `images` e `specs` (almeno `area` e `slope`) in `assets/products.js`.
+1. Compila `affiliateUrl` e `imageUrl` (un solo URL immagine) e `specs` (almeno `area` e `slope`) in `assets/products.js`.
 2. Compila `ownerName` e `ownerEmail` in `SITE_CONFIG`.
 3. Scrivi il tuo dominio in `SITE_URL` dentro `_sorgente/genera_sito.py` e rigenera:
    così sitemap, robots.txt e canonical usano l'indirizzo giusto.
 4. Pubblica la cartella su Vercel. I link sono relativi (`guide.html`, `index.html#quiz`):
    il sito funziona uguale anche aprendo `index.html` dal computer o con Live Server in VS Code.
-5. Registra il sito su Google Search Console e invia `https://tuodominio/sitemap.xml`.
+5. Quando il dominio personalizzato sarà attivo, aggiorna `SITE_URL` e invia la nuova sitemap a Google Search Console.

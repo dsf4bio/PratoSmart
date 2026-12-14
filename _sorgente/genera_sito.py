@@ -24,7 +24,7 @@ from guide import ARTICLES, GROUPS, HOME_FAQ, HOME_FEATURED  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 SITE_NAME = "PratoSmart"
-SITE_URL = ""                 # ✏️ es. "https://www.pratosmart.it" (senza / finale)
+SITE_URL = "https://pratosmart.vercel.app"  # dominio pubblico dichiarato dal repository
 UPDATED_ISO = "2026-10-26"
 UPDATED_IT = "26 ottobre 2026"
 ASSET_VERSION = "20261026b"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
@@ -266,6 +266,8 @@ def page(*, slug, title, desc, body, schemas=(), active=None, noindex=False,
     if url:
         seo.append(f'<link rel="canonical" href="{url}">')
         seo.append(f'<meta property="og:url" content="{url}">')
+        seo.append(f'<link rel="alternate" hreflang="it" href="{url}">')
+        seo.append(f'<link rel="alternate" hreflang="x-default" href="{url}">')
     seo_html = "\n  ".join(seo)
     schema_html = "\n  ".join(json_ld(s) for s in schemas if s)
     return f'''<!DOCTYPE html>
@@ -283,8 +285,8 @@ def page(*, slug, title, desc, body, schemas=(), active=None, noindex=False,
   <meta property="og:site_name" content="{SITE_NAME}">
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(desc)}">
-  <!-- ✏️ Immagine per la condivisione sui social (1200×630 px), es.:
-  <meta property="og:image" content="https://www.tuodominio.it/img/condivisione.jpg"> -->
+  <!-- Inserisci qui, quando disponibile, un'immagine sociale reale 1200×630 px:
+       <meta property="og:image" content="https://..."> -->
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="{FAVICON}">
   <link rel="stylesheet" href="/assets/style.css?v={ASSET_VERSION}">

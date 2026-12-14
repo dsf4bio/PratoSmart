@@ -618,6 +618,12 @@ ARTICLES = [
                 "Senza filo, trazione integrale e grandi superfici.",
                 budget="alto", robots="true",
             )),
+            ("b", products_block(
+                "Fascia da verificare",
+                "Robot senza fascia di prezzo indicata",
+                "La fascia non è stata specificata per questi modelli: verifica il prezzo aggiornato nella scheda Amazon, senza basarti su stime.",
+                budget="unknown", robots="true",
+            )),
             ("s", "risparmiare", "Come risparmiare sull'acquisto", """
 <ol>
   <li><strong>Compra fuori stagione</strong>: tra autunno e inverno la domanda cala e le promozioni sono più frequenti.</li>

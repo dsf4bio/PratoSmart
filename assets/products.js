@@ -179,7 +179,7 @@ const products = [
     title: "MOVA LiDAX Ultra 1600 Robot Tagliaerba",
     category: "Giardini grandi",
     badge: "",
-    budget: "alto",
+    budget: "",
     specs: { area: null, slope: null, navigation: "", connectivity: "", noise: null, cutHeight: "" },
     tags: [],
     description: "Per giardini divisi in più aree, ad esempio davanti e dietro casa: dall'app puoi definire le zone e decidere quando tagliare ciascuna.",
@@ -196,7 +196,7 @@ const products = [
     badge: "Fino a 500 m² · RTK + Vision",
     budget: "",
     specs: { area: 500, slope: 30, navigation: "RTK + Vision, senza filo", connectivity: "App", noise: 58, cutHeight: "" },
-    tags: [],
+    tags: ["pendenza"],
     description: "Robot senza filo perimetrale per prati fino a 500 m², con navigazione RTK e telecamera VisionFence. Mappa il giardino e riconosce gli ostacoli tramite app.",
     benefits: ["Mappatura automatica", "RTK + VisionFence", "Fino a 30% di pendenza"],
     idealFor: ["Hai un prato fino a 500 m²", "Vuoi fare a meno del filo perimetrale"],
@@ -211,7 +211,7 @@ const products = [
     badge: "Fino a 1.200 m² · LiDAR",
     budget: "",
     specs: { area: 1200, slope: 45, navigation: "LiDAR 3D + Visione AI, senza filo", connectivity: "App", noise: null, cutHeight: "" },
-    tags: [],
+    tags: ["pendenza"],
     description: "Robot senza filo perimetrale per giardini fino a 1.200 m², con LiDAR 3D a 360° e visione AI. Mappa automaticamente il prato e riconosce gli ostacoli.",
     benefits: ["LiDAR 3D a 360°", "Mappatura automatica", "Pendenze fino al 45%"],
     idealFor: ["Hai un prato fino a 1.200 m²", "Vuoi evitare filo e stazione RTK"],
@@ -226,7 +226,7 @@ const products = [
     badge: "Fino a 1.200 m² · LiDAR + AI",
     budget: "",
     specs: { area: 1200, slope: 50, navigation: "LiDAR 3D + Telecamera AI, senza filo", connectivity: "App", noise: null, cutHeight: "30–70 mm" },
-    tags: [],
+    tags: ["pendenza"],
     description: "Robot per giardini fino a 1.200 m², con LiDAR 3D e telecamera AI per mappare il prato senza filo perimetrale. Gestisce zone e altezza di taglio tramite app.",
     benefits: ["LiDAR 3D a 360°", "Gestione multi-zona", "Taglio regolabile da app"],
     idealFor: ["Hai un prato fino a 1.200 m²", "Vuoi mappatura e gestione da app"],
@@ -280,7 +280,7 @@ const SITE_CONFIG = {
   cookieNoticeVersion: "2026-10-26", // cambiala se modifichi l'avviso: il banner ricomparirà a tutti
 
   // Data mostrata sopra il catalogo: aggiornala quando cambi i prodotti
-  catalogUpdated: "26 ottobre 2026",
+  catalogUpdated: "14 dicembre 2026",
 
   // Riquadro "Chi cura PratoSmart": compare solo se compili authorName
   authorName: "",                    // es. "Mario Rossi"

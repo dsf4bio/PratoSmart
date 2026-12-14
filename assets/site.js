@@ -536,7 +536,8 @@
     const robotsOnly = el.dataset.robots === "true";
     return products.filter(function (p) {
       if (categories.length && categories.indexOf(p.category) < 0) return false;
-      if (budget && p.budget !== budget) return false;
+      if (budget === "unknown" && String(p.budget || "").trim()) return false;
+      if (budget && budget !== "unknown" && p.budget !== budget) return false;
       if (wireless === "true" && !(isRobot(p) && isWireless(p))) return false;
       if (wireless === "false" && !(isRobot(p) && !isWireless(p))) return false;
       if (tag && !hasTag(p, tag)) return false;

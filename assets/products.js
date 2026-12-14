@@ -41,9 +41,11 @@
    - description  → descrizione (toni prudenti). Nella scheda se ne vedono le prime
                     righe: il resto si apre con "Scopri di più".
    - benefits     → 2 o 3 caratteristiche
+   title, description e benefits vanno inseriti e verificati manualmente:
+   il solo affiliateUrl non importa i contenuti dalla pagina Amazon.
    - idealFor     → "Ideale se…": 1–3 situazioni in cui è una buona scelta
    - notFor       → "Lascia perdere se…": 1–2 limiti onesti (aumentano la fiducia)
-   - affiliateUrl → il TUO link affiliato (https://...)
+   - affiliateUrl → link affiliato completo oppure URL HTTPS https://link.amazon/...
    - imageUrl     → UNA sola foto reale, preferibilmente fornita da Amazon/SiteStripe.
                     Lascia il placeholder se non ce l'hai: non verrà mostrata una foto falsa.
 

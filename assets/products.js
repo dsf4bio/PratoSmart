@@ -174,7 +174,7 @@ const products = [
   },
   {
     id: "robot-multizona-grandi",
-    title: "Robot tagliaerba multizona",
+    title: "MOVA LiDAX Ultra 1600 Robot Tagliaerba",
     category: "Giardini grandi",
     badge: "",
     budget: "alto",

@@ -67,7 +67,7 @@ const products = [
     idealFor: ["Hai un prato fino a 300 m²", "Vuoi programmare il taglio da app"],
     notFor: ["Non vuoi installare il filo perimetrale"],
     affiliateUrl: "https://link.amazon/B06OFkq4U",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61lvKbNm3LL._AC_SL1500_.jpg"
   },
   {
     id: "robot-app-piccoli",
@@ -112,7 +112,7 @@ const products = [
     idealFor: ["Hai un prato fino a 800 m²", "Vuoi evitare filo e stazione RTK"],
     notFor: [],
     affiliateUrl: "https://link.amazon/B0ikXJR1o",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61Cveq93u+L._AC_SL1500_.jpg"
   },
   {
     id: "robot-pendenze-medi",
@@ -202,7 +202,7 @@ const products = [
     idealFor: ["Hai un prato fino a 500 m²", "Vuoi fare a meno del filo perimetrale"],
     notFor: ["Il prato supera i 500 m²"],
     affiliateUrl: "https://link.amazon/B09MhSAL8",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61qDG0DCUWL._AC_SL1500_.jpg"
   },
   {
     id: "robot-visione-senza-filo",
@@ -217,7 +217,7 @@ const products = [
     idealFor: ["Hai un prato fino a 1.200 m²", "Vuoi evitare filo e stazione RTK"],
     notFor: ["Il prato supera i 1.200 m²"],
     affiliateUrl: "https://link.amazon/B03o3vhgk",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71sWxe7oszL._AC_SL1500_.jpg"
   },
   {
     id: "robot-mappatura-senza-filo",
@@ -232,7 +232,7 @@ const products = [
     idealFor: ["Hai un prato fino a 1.200 m²", "Vuoi mappatura e gestione da app"],
     notFor: ["Il prato supera i 1.200 m²"],
     affiliateUrl: "https://link.amazon/B02XmFz4C",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71X2osZMNgL._AC_SL1500_.jpg"
   },
   {
     id: "garage-robot",

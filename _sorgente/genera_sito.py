@@ -27,7 +27,7 @@ SITE_NAME = "PratoSmart"
 SITE_URL = "https://pratosmart.vercel.app"  # dominio pubblico dichiarato dal repository
 UPDATED_ISO = "2026-10-26"
 UPDATED_IT = "26 ottobre 2026"
-ASSET_VERSION = "20261026b"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
+ASSET_VERSION = "20261214a"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
 
 ARTICLE_BY_SLUG = {a["slug"]: a for a in ARTICLES}
 GROUP_OF = {slug: name for name, slugs in GROUPS for slug in slugs}

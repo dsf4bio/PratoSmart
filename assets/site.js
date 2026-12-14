@@ -113,6 +113,9 @@
       return { ok: false, reason: "invalid" };
     }
     if (url.protocol !== "https:" && url.protocol !== "http:") return { ok: false, reason: "invalid" };
+    if (url.protocol === "https:" && url.hostname.toLowerCase() === "link.amazon" && /^https:\/\/link\.amazon\//i.test(value)) {
+      return { ok: true, href: url.href };
+    }
     if (!/(^|\.)amazon\.it$/i.test(url.hostname)) return { ok: false, reason: "invalid" };
     if (url.searchParams.get("tag") !== "pratosmart-21") return { ok: false, reason: "invalid" };
     return { ok: true, href: url.href };
@@ -123,7 +126,7 @@
     if (reason === "missing") {
       return "Link affiliato mancante: compila il campo \"affiliateUrl\" del prodotto \"" + id + "\" in assets/products.js.";
     }
-    return "Il campo \"affiliateUrl\" del prodotto \"" + id + "\" deve essere un URL Amazon.it HTTPS con il parametro tag=pratosmart-21.";
+    return "Il campo \"affiliateUrl\" del prodotto \"" + id + "\" deve essere un URL Amazon.it con tag=pratosmart-21 oppure iniziare con https://link.amazon/.";
   }
 
   /* ---------- Validazione degli URL delle immagini ---------- */

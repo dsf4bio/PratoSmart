@@ -44,7 +44,7 @@ def products_block(eyebrow, title, intro, **filters):
     """Griglia di prodotti filtrata (vedi i data-* descritti in assets/site.js).
     Se nessun prodotto corrisponde ai filtri, il blocco si nasconde da solo."""
     block_id = f"robot-{next(_block_ids)}"
-    attrs = " ".join(f'data-{key}="{esc(str(value))}"' for key, value in filters.items())
+    attrs = " ".join(f'data-{key.replace("_", "-")}="{esc(str(value))}"' for key, value in filters.items())
     return f'''<section class="product-block" id="{block_id}" data-product-block aria-labelledby="{block_id}-title">
   <div class="container">
     <div class="section-head">

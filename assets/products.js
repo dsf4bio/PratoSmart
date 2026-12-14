@@ -36,6 +36,7 @@
         cutHeight    altezza di taglio (es. "20–60 mm")
       Lascia null o "" i dati che non conosci: non vengono mostrati.
       Superficie e pendenza rendono il quiz molto più preciso.
+   - accessoryType → per accessori: "garage", "lame" o "filo".
    - tags         → parole chiave facoltative per comparire in guide specifiche:
                       "pendenza" → compare nella guida ai terreni in pendenza
    - description  → descrizione (toni prudenti). Nella scheda se ne vedono le prime
@@ -236,34 +237,133 @@ const products = [
   },
   {
     id: "garage-robot",
-    title: "Garage per robot tagliaerba",
+    title: "Garage con tetto per robot tagliaerba",
     category: "Accessori",
+    accessoryType: "garage",
     badge: "",
     tags: [],
-    description: "Una copertura per la base di ricarica che ripara il robot da sole e pioggia e lo rende più ordinato da vedere in giardino.",
-    benefits: ["Protegge da sole e pioggia", "Si monta sopra la base", "Verifica la compatibilità con il tuo modello"],
+    description: "Copertura da installare sopra la base di ricarica. Prima dell'acquisto verifica misure, montaggio e compatibilità con robot e base.",
+    benefits: ["Copertura per la base", "Montaggio da verificare", "Controlla la compatibilità"],
     affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
     imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "lame-ricambio",
-    title: "Lame di ricambio per robot tagliaerba",
+    title: "Set di lame standard per robot tagliaerba",
     category: "Accessori",
+    accessoryType: "lame",
     badge: "",
     tags: [],
-    description: "Lame affilate aiutano a ottenere un taglio più pulito. Scegli il set compatibile con la marca e il modello del tuo robot.",
-    benefits: ["Per un taglio più netto", "Confezione con più lame", "Controlla la compatibilità"],
+    description: "Lame di ricambio per la manutenzione periodica del robot. Controlla forma, fori e compatibilità indicata nella scheda prima di ordinarle.",
+    benefits: ["Ricambio standard", "Verifica fori e misura", "Compatibilità da controllare"],
     affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
     imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
     id: "kit-filo-perimetrale",
-    title: "Kit filo perimetrale e picchetti",
+    title: "Filo perimetrale standard per robot tagliaerba",
     category: "Accessori",
+    accessoryType: "filo",
     badge: "",
     tags: [],
-    description: "Per installare o ampliare il perimetro di lavoro dei robot con filo: utile anche per riparazioni o per aggiungere nuove zone.",
-    benefits: ["Filo e picchetti di fissaggio", "Utile per ampliare il perimetro", "Verifica la compatibilità"],
+    description: "Cavo per delimitare o ampliare l'area di lavoro dei robot con filo perimetrale. Verifica diametro, lunghezza e compatibilità con la centralina.",
+    benefits: ["Perimetro o ampliamento", "Verifica il diametro", "Compatibilità da controllare"],
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
+  },
+  {
+    id: "garage-tetto-apribile",
+    title: "Garage per robot tagliaerba con tetto apribile",
+    category: "Accessori",
+    accessoryType: "garage",
+    badge: "",
+    tags: [],
+    description: "Copertura con tetto apribile per facilitare l'accesso al robot e alla base. Verifica ingombri, apertura e compatibilità con il tuo modello.",
+    benefits: ["Tetto apribile", "Accesso alla base", "Misure da verificare"],
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
+  },
+  {
+    id: "garage-protezioni-laterali",
+    title: "Garage per robot tagliaerba con protezioni laterali",
+    category: "Accessori",
+    accessoryType: "garage",
+    badge: "",
+    tags: [],
+    description: "Struttura copri-base con protezioni laterali. Controlla dimensioni, ventilazione e istruzioni di installazione prima dell'acquisto.",
+    benefits: ["Protezioni laterali", "Copertura della base", "Misure da verificare"],
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
+  },
+  {
+    id: "garage-legno",
+    title: "Garage in legno per robot tagliaerba",
+    category: "Accessori",
+    accessoryType: "garage",
+    badge: "",
+    tags: [],
+    description: "Copertura in legno da abbinare alla base di ricarica. Verifica trattamento per esterni, dimensioni e compatibilità con il robot.",
+    benefits: ["Struttura in legno", "Stile da giardino", "Trattamento da verificare"],
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
+  },
+  {
+    id: "lame-rinforzate",
+    title: "Set di lame rinforzate per robot tagliaerba",
+    category: "Accessori",
+    accessoryType: "lame",
+    badge: "",
+    tags: [],
+    description: "Ricambi proposti come versione rinforzata. Verifica materiale, dimensioni, viti incluse e compatibilità con marca e modello del robot.",
+    benefits: ["Versione rinforzata", "Controlla le viti", "Compatibilità da verificare"],
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
+  },
+  {
+    id: "lame-con-viti",
+    title: "Set di lame con viti per robot tagliaerba",
+    category: "Accessori",
+    accessoryType: "lame",
+    badge: "",
+    tags: [],
+    description: "Set di ricambio che può includere le viti di fissaggio: controlla il contenuto della confezione e la compatibilità prima dell'acquisto.",
+    benefits: ["Lame e viti", "Contenuto da verificare", "Compatibilità da controllare"],
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
+  },
+  {
+    id: "disco-lame",
+    title: "Disco portalame di ricambio per robot tagliaerba",
+    category: "Accessori",
+    accessoryType: "lame",
+    badge: "",
+    tags: [],
+    description: "Disco portalame di ricambio per i modelli che utilizzano questo componente. Verifica forma, attacco e compatibilità specifica.",
+    benefits: ["Disco portalame", "Controlla l'attacco", "Per modelli compatibili"],
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
+  },
+  {
+    id: "filo-perimetrale-rinforzato",
+    title: "Filo perimetrale rinforzato per robot tagliaerba",
+    category: "Accessori",
+    accessoryType: "filo",
+    badge: "",
+    tags: [],
+    description: "Cavo perimetrale presentato come versione rinforzata. Controlla sezione, lunghezza e compatibilità con il tuo robot prima della posa.",
+    benefits: ["Versione rinforzata", "Sezione da verificare", "Compatibilità da controllare"],
+    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
+    imageUrl: "INSERISCI_URL_IMMAGINE"
+  },
+  {
+    id: "filo-perimetrale-kit-riparazione",
+    title: "Kit di riparazione e giunzione per filo perimetrale",
+    category: "Accessori",
+    accessoryType: "filo",
+    badge: "",
+    tags: [],
+    description: "Kit per riparare o collegare tratti di filo perimetrale. Verifica il tipo di connettore richiesto dalla centralina e il contenuto della confezione.",
+    benefits: ["Riparazione del cavo", "Giunzioni da verificare", "Compatibilità centralina"],
     affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
     imageUrl: "INSERISCI_URL_IMMAGINE"
   }

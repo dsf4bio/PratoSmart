@@ -10,6 +10,7 @@
        data-budget="medio"    solo questa fascia di spesa
        data-wireless="true"   solo senza filo ("false": solo con filo)
        data-tag="pendenza"    solo i prodotti con questo tag
+       data-accessory-type   accessori: "garage", "lame" o "filo"
        data-robots="true"     esclude gli accessori
        data-limit="6"         numero massimo di schede
    - data-picks               corpo della tabella "Le migliori scelte"
@@ -533,6 +534,7 @@
     const budget = el.dataset.budget || "";
     const wireless = el.dataset.wireless || "";
     const tag = el.dataset.tag || "";
+    const accessoryType = el.dataset.accessoryType || "";
     const robotsOnly = el.dataset.robots === "true";
     return products.filter(function (p) {
       if (categories.length && categories.indexOf(p.category) < 0) return false;
@@ -541,6 +543,7 @@
       if (wireless === "true" && !(isRobot(p) && isWireless(p))) return false;
       if (wireless === "false" && !(isRobot(p) && !isWireless(p))) return false;
       if (tag && !hasTag(p, tag)) return false;
+      if (accessoryType && p.accessoryType !== accessoryType) return false;
       if (robotsOnly && !isRobot(p)) return false;
       return true;
     });

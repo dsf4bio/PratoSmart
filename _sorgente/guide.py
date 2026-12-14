@@ -692,10 +692,16 @@ ARTICLES = [
                 "Il filo può restare in superficie, fissato con i picchetti: in poche settimane l'erba lo ricopre. Interrarlo di qualche centimetro lo protegge da arieggiatori e attrezzi. In entrambi i casi segui le indicazioni del produttore.",
             )),
             ("b", products_block(
-                "Accessori",
-                "Accessori utili per l'installazione",
-                "Kit di filo e picchetti per ampliare o riparare il perimetro, garage per proteggere robot e base.",
-                category="Accessori",
+                "Filo perimetrale",
+                "Filo e kit per la posa o la riparazione",
+                "Scegli filo e connettori compatibili con il robot; controlla lunghezza, sezione e specifiche indicate dal produttore.",
+                category="Accessori", accessory_type="filo",
+            )),
+            ("b", products_block(
+                "Protezione della base",
+                "Garage per robot tagliaerba",
+                "Confronta dimensioni, aperture e compatibilità della copertura con il robot e la base di ricarica.",
+                category="Accessori", accessory_type="garage",
             )),
             ("s", "senza-filo", "Configurare un robot senza filo", """
 <ol>
@@ -758,10 +764,16 @@ ARTICLES = [
 <p>Lame consumate strappano l'erba invece di tagliarla: le punte ingialliscono e il prato diventa più vulnerabile alle malattie. Molti robot usano lame piccole e leggere, simili a lamette, da sostituire spesso; altri hanno un disco o una lama unica.</p>
 <p>Segui gli intervalli indicati dal produttore e anticipali se il prato ha molti rametti, sassi o terreno sabbioso. Sostituisci tutte le lame insieme, con le viti nuove, per mantenere il disco bilanciato.</p>"""),
             ("b", products_block(
-                "Ricambi",
-                "Ricambi e accessori della selezione",
-                "Lame, garage e kit per tenere il robot in forma. Controlla sempre la compatibilità con il tuo modello.",
-                category="Accessori",
+                "Lame di ricambio",
+                "Set lame e dischi portalame",
+                "Verifica forma, attacco e compatibilità con marca e modello prima di scegliere un ricambio.",
+                category="Accessori", accessory_type="lame",
+            )),
+            ("b", products_block(
+                "Protezione",
+                "Garage per robot e base di ricarica",
+                "Controlla misure e compatibilità con il tuo impianto prima dell'acquisto.",
+                category="Accessori", accessory_type="garage",
             )),
             ("s", "batteria", "La batteria", """
 <p>Le batterie agli ioni di litio dei robot non amano né il caldo eccessivo né il gelo. In estate un garage o una tettoia sopra la base riducono la temperatura; in inverno la batteria va conservata in un luogo asciutto e non troppo freddo.</p>

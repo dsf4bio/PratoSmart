@@ -27,7 +27,7 @@ SITE_NAME = "PratoSmart"
 SITE_URL = "https://pratosmart.vercel.app"  # dominio pubblico dichiarato dal repository
 UPDATED_ISO = "2026-10-26"
 UPDATED_IT = "26 ottobre 2026"
-ASSET_VERSION = "20261214c"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
+ASSET_VERSION = "20261214d"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
 
 ARTICLE_BY_SLUG = {a["slug"]: a for a in ARTICLES}
 GROUP_OF = {slug: name for name, slugs in GROUPS for slug in slugs}
@@ -435,17 +435,17 @@ def build_home():
           </div>
 
           <div class="hero-content">
-            <p class="eyebrow">Robot tagliaerba 2026 · Confronto e guide</p>
-            <h1 id="hero-title">Il robot tagliaerba giusto per il tuo giardino, <em>senza sbagliare acquisto.</em></h1>
-            <p class="hero-lead">Rispondi a quattro domande e scopri quale robot fa per te. Confronta i modelli con e senza filo perimetrale, leggi pregi e limiti, e verifica prezzo e disponibilità su Amazon.it.</p>
+            <p class="eyebrow">PratoSmart · La cultura del prato intelligente</p>
+            <h1 id="hero-title">Il robot giusto.<br><em>Il prato, al meglio.</em></h1>
+            <p class="hero-lead">Una scelta più semplice per il tuo giardino. Confronta robot e tecnologie, trova la superficie giusta e scopri cosa conta davvero prima dell’acquisto.</p>
             <div class="hero-actions">
               <a class="btn btn-cta" href="#quiz">Trova il tuo robot {ARROW}</a>
               <a class="btn btn-ghost" href="#migliori">Le migliori scelte</a>
             </div>
             <p class="hero-note">
-              <span>Quiz in 30 secondi</span>
-              <span>Pregi e limiti di ogni robot</span>
-              <span>Link diretti ad Amazon.it</span>
+              <span>Consigli su misura</span>
+              <span>Pregi e limiti, senza filtri</span>
+              <span>Prezzi aggiornati dal venditore</span>
             </p>
           </div>
 

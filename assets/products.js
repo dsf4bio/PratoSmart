@@ -184,8 +184,8 @@ const products = [
     benefits: ["Gestione di più zone di taglio", "Programmazione per singola area", "Controllo da app"],
     idealFor: ["Il giardino è diviso in più aree"],
     notFor: ["Hai un unico prato piccolo"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    affiliateUrl: "https://link.amazon/B00nYl84I",
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71sWxe7oszL._AC_SL1500_.jpg"
   },
   {
     id: "robot-rtk-senza-filo",

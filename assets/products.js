@@ -324,15 +324,15 @@ const products = [
   },
   {
     id: "lame-rinforzate",
-    title: "Set di lame rinforzate per robot tagliaerba",
+    title: "RASENWERK – 9 lame di ricambio con viti per Bosch Indego",
     category: "Accessori",
     accessoryType: "lame",
     badge: "",
     tags: [],
-    description: "Ricambi proposti come versione rinforzata. Verifica materiale, dimensioni, viti incluse e compatibilità con marca e modello del robot.",
-    benefits: ["Versione rinforzata", "Controlla le viti", "Compatibilità da verificare"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    description: "Set RASENWERK da 9 lame in acciaio inox con lega al carburo di titanio e 9 viti zincate con vernice di sicurezza. Dichiarato compatibile con tutti i modelli Bosch Indego; verifica comunque la compatibilità del tuo modello prima dell'acquisto.",
+    benefits: ["Compatibile con Bosch Indego", "9 lame e 9 viti", "Acciaio inox al carburo di titanio"],
+    affiliateUrl: "https://link.amazon/B0dlqEiPK",
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81EERlfkjvL._AC_SL1500_.jpg"
   },
   {
     id: "lame-con-viti",

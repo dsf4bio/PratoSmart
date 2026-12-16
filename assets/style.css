@@ -2579,17 +2579,24 @@ body {
   transition: transform 280ms cubic-bezier(0.2, 0.75, 0.25, 1), background-color 280ms ease, border-color 280ms ease;
 }
 .guide-card:hover { border-color: rgba(56, 108, 73, 0.42); background: #FFFEFA; box-shadow: var(--shadow-soft); }
-.guide-visual { position: relative; align-items: center; height: 110px; }
+.guide-visual {
+  position: relative;
+  width: 102px;
+  height: 102px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+}
 .guide-visual::before {
   position: absolute;
-  left: 0;
+  inset: 0;
   width: 102px;
   height: 102px;
   border: 1px solid rgba(56, 108, 73, 0.18);
   border-radius: 50%;
   content: "";
 }
-.guide-visual span { position: relative; margin-left: 29px; border-radius: 4px; }
+.guide-visual span { position: relative; margin: 0; border-radius: 4px; }
 .guide-visual.s span { width: 35px; height: 35px; }
 .guide-visual.m span { width: 57px; height: 57px; }
 .guide-visual.l span { width: 82px; height: 82px; }

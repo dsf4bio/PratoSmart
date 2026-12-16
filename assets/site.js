@@ -663,17 +663,68 @@
     return row;
   }
 
+  function getPickProducts(body) {
+    return body.dataset.ids
+      ? filterProducts(body)
+      : products.filter(function (p) { return String(p.badge || "").trim(); });
+  }
+
+  function createPickCard(product) {
+    const card = document.createElement("article");
+    card.className = "pick-card";
+    const title = document.createElement("h3");
+    title.className = "pick-card-title";
+    title.id = "pick-card-" + product.id;
+    title.textContent = product.title;
+    card.setAttribute("aria-labelledby", title.id);
+
+    const media = createThumb(product, "pick-card-media");
+    const header = document.createElement("div");
+    header.className = "pick-card-header";
+    const badge = createBadge(product, "pick-card-badge");
+    if (badge) header.appendChild(badge);
+    header.append(title, createCardLink(product));
+
+    const specs = document.createElement("dl");
+    specs.className = "pick-card-specs";
+    PICK_COLUMNS.forEach(function (col) {
+      const item = document.createElement("div");
+      const label = document.createElement("dt");
+      label.textContent = col.label;
+      const value = document.createElement("dd");
+      value.textContent = getSpecValue(product, col.key);
+      item.append(label, value);
+      specs.appendChild(item);
+    });
+
+    const action = document.createElement("div");
+    action.className = "pick-card-action";
+    action.append.apply(action, createAffiliateAction(product, "scelte", null));
+    card.append(media, header, specs, action);
+    return card;
+  }
+
   function renderPicks() {
     document.querySelectorAll("[data-picks]").forEach(function (body) {
-      const picks = body.dataset.ids
-        ? filterProducts(body)
-        : products.filter(function (p) { return String(p.badge || "").trim(); });
+      const picks = getPickProducts(body);
       if (!picks.length) {
         const section = body.closest("[data-picks-section]");
         if (section) section.hidden = true;
         return;
       }
       body.replaceChildren.apply(body, picks.map(createPickRow));
+    });
+  }
+
+  function renderPickCards() {
+    document.querySelectorAll("[data-picks-cards]").forEach(function (container) {
+      const picks = getPickProducts(container);
+      if (!picks.length) {
+        const section = container.closest("[data-picks-section]");
+        if (section) section.hidden = true;
+        return;
+      }
+      container.replaceChildren.apply(container, picks.map(createPickCard));
     });
   }
 
@@ -1256,6 +1307,7 @@
   validateCatalog();
   renderProductGrids();
   renderPicks();
+  renderPickCards();
   setupQuiz();
   setupGuideButtons();
   setupHeroCarousel();

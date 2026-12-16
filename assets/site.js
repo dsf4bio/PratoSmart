@@ -675,7 +675,7 @@
     const title = document.createElement("h3");
     title.className = "pick-card-title";
     title.id = "pick-card-" + product.id;
-    title.textContent = product.title;
+    title.textContent = product.pickTitle || product.title;
     card.setAttribute("aria-labelledby", title.id);
 
     const media = createThumb(product, "pick-card-media");

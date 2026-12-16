@@ -2556,7 +2556,7 @@ body {
 .pick-card-media {
   position: relative;
   width: 100%;
-  height: 220px;
+  height: 290px;
   flex: none;
   overflow: hidden;
   background: #F0EFE8;
@@ -2566,7 +2566,7 @@ body {
   inset: 0;
   width: 100%;
   height: 100%;
-  padding: 22px;
+  padding: 10px;
   object-fit: contain;
   mix-blend-mode: multiply;
 }
@@ -2881,7 +2881,7 @@ body {
   .section-title.is-small { font-size: 1.9rem; }
   .catalog .product-grid { grid-template-columns: 1fr; gap: 16px; }
   .picks-grid { grid-template-columns: 1fr; gap: 15px; }
-  .pick-card-media { height: 230px; }
+  .pick-card-media { height: 280px; }
   .pick-card-header { padding: 17px 18px 12px; }
   .pick-card-specs { margin-inline: 18px; }
   .pick-card-action { padding: 14px 18px 18px; }

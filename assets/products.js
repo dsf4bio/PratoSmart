@@ -15,6 +15,7 @@
    - asin         → ASIN Amazon reale, facoltativo quando è verificabile
    - title        → nome mostrato. USA MARCA E MODELLO VERI
                     (es. "Segway Navimow i105E"): è ciò che la gente cerca su Google.
+   - pickTitle    → nome breve facoltativo per la selezione in homepage.
    - category     → una delle categorie in CATEGORIES (più in basso).
                     Decide in quali guide compare il prodotto:
                       "Giardini piccoli"       → guida piccoli giardini
@@ -59,6 +60,7 @@ const products = [
   {
     id: "robot-compatto-piccoli",
     title: "YARDCARE L3 – Robot Tagliaerba Automatico con Applicazione Smartphone, Stazione di Ricarica e Programmazione del Taglio per Giardini fino a 300 m².",
+    pickTitle: "YARDCARE L3",
     category: "Giardini piccoli",
     badge: "Fino a 300 m²",
     budget: "",
@@ -106,6 +108,7 @@ const products = [
   {
     id: "robot-wifi-medi",
     title: "eufy E15 – Robot Tagliaerba Senza Filo Perimetrale, TrueVision, Navigazione Intelligente AI e Mappatura Automatica per Giardini fino a 800 m².",
+    pickTitle: "eufy E15",
     category: "Giardini medi",
     badge: "Fino a 800 m² · senza filo",
     budget: "",
@@ -153,6 +156,7 @@ const products = [
   {
     id: "robot-grandi-superfici",
     title: "Segway Navimow X420 – Robot Tagliaerba AWD con Garage X, fino a 2.000 m²",
+    pickTitle: "Segway Navimow X420",
     category: "Giardini grandi",
     badge: "Fino a 2.000 m²",
     budget: "",
@@ -185,6 +189,7 @@ const products = [
   {
     id: "robot-multizona-grandi",
     title: "MAMMOTION LUBA mini 2 AWD 1500 – Robot Senza Filo con LiDAR e Garage Mini",
+    pickTitle: "MAMMOTION LUBA mini 2 AWD",
     category: "Giardini medi",
     badge: "Fino a 1.500 m²",
     budget: "",
@@ -201,6 +206,7 @@ const products = [
   {
     id: "robot-rtk-senza-filo",
     title: "Segway Navimow i105E – Robot Tagliaerba Senza Filo Perimetrale, 500 m², RTK + Vision, Mappatura Automatica e Intelligenza Artificiale.",
+    pickTitle: "Segway Navimow i105E",
     category: "Giardini piccoli",
     badge: "Fino a 500 m² · RTK + Vision",
     budget: "",
@@ -216,6 +222,7 @@ const products = [
   {
     id: "robot-visione-senza-filo",
     title: "MOVA LiDAX Ultra 1200 – Robot Tagliaerba Senza Filo Perimetrale, LiDAR 3D a 360°, Visione AI e Mappatura Automatica.",
+    pickTitle: "MOVA LiDAX Ultra 1200",
     category: "Giardini medi",
     badge: "Fino a 1.200 m² · LiDAR",
     budget: "",

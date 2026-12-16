@@ -27,7 +27,7 @@ SITE_NAME = "PratoSmart"
 SITE_URL = "https://pratosmart.vercel.app"  # dominio pubblico dichiarato dal repository
 UPDATED_ISO = "2026-10-26"
 UPDATED_IT = "26 ottobre 2026"
-ASSET_VERSION = "20261216c"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
+ASSET_VERSION = "20261216d"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
 
 ARTICLE_BY_SLUG = {a["slug"]: a for a in ARTICLES}
 GROUP_OF = {slug: name for name, slugs in GROUPS for slug in slugs}
@@ -519,12 +519,12 @@ def build_home():
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">I consigli PratoSmart</p>
-            <h2 class="section-title" id="picks-title">Scelte per il tuo prato</h2>
+            <p class="eyebrow">Selezione PratoSmart</p>
+            <h2 class="section-title" id="picks-title">Robot per il tuo prato</h2>
           </div>
-          <p class="section-intro">Modelli selezionati per superfici ed esigenze diverse. Confronta i dati essenziali.</p>
+          <p class="section-intro">Sei modelli, dal giardino compatto ai prati più ampi.</p>
         </div>
-        <div class="picks-grid" data-picks-cards></div>
+        <div class="picks-grid" data-picks-cards data-ids="robot-compatto-piccoli,robot-rtk-senza-filo,robot-wifi-medi,robot-visione-senza-filo,robot-multizona-grandi,robot-grandi-superfici"></div>
         <p class="picks-note">Verifica sempre i dati e la compatibilità nella scheda del produttore prima dell'acquisto.</p>
       </div>
     </section>

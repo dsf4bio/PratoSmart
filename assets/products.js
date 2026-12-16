@@ -245,15 +245,15 @@ const products = [
   },
   {
     id: "garage-robot",
-    title: "Garage con tetto per robot tagliaerba",
+    title: "KESSER – Tettoia universale per robot tagliaerba, con tetto in policarbonato",
     category: "Accessori",
     accessoryType: "garage",
     badge: "",
     tags: [],
-    description: "Copertura da installare sopra la base di ricarica. Prima dell'acquisto verifica misure, montaggio e compatibilità con robot e base.",
-    benefits: ["Copertura per la base", "Montaggio da verificare", "Controlla la compatibilità"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    description: "Tettoia KESSER da 82 × 103 × 47 cm per robot e stazione di ricarica. Il tetto in policarbonato con protezione UV ripara da pioggia e piccola grandine; sono inclusi picchetti per il fissaggio sul prato.",
+    benefits: ["Policarbonato con protezione UV", "Picchetti inclusi", "Set pulizia incluso"],
+    affiliateUrl: "https://link.amazon/B01bhz3c2",
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81MyTs13BfL._AC_SL1500_.jpg"
   },
   {
     id: "lame-ricambio",
@@ -305,15 +305,15 @@ const products = [
   },
   {
     id: "garage-legno",
-    title: "Garage in legno per robot tagliaerba",
+    title: "Garage per robot tagliaerba in acciaio zincato, tetto a doppia falda",
     category: "Accessori",
     accessoryType: "garage",
     badge: "",
     tags: [],
-    description: "Copertura in legno da abbinare alla base di ricarica. Verifica trattamento per esterni, dimensioni e compatibilità con il robot.",
-    benefits: ["Struttura in legno", "Stile da giardino", "Trattamento da verificare"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    description: "Copertura in acciaio zincato per robot e base di ricarica, con tetto a doppia falda e dimensioni dichiarate di 84 × 72 × 45 cm. Il fissaggio al suolo è incluso; verifica gli ingombri rispetto al tuo robot e alla stazione.",
+    benefits: ["Acciaio zincato", "Tetto a doppia falda", "Fissaggio al suolo incluso"],
+    affiliateUrl: "https://link.amazon/B0a30uNwK",
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/6169tmcuSaL._AC_SL1000_.jpg"
   },
   {
     id: "lame-rinforzate",

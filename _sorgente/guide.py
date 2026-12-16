@@ -23,9 +23,9 @@ ARTICLES = [
         "short": "Come scegliere",
         "card_title": "Come scegliere un robot tagliaerba",
         "card_text": "I sette criteri che contano davvero, nell'ordine giusto, e gli errori da evitare.",
-        "title": "Come scegliere un robot tagliaerba: guida completa 2026",
+        "title": "Come scegliere un robot tagliaerba: guida completa 2027",
         "desc": "Superficie, pendenza, filo o senza filo, app, sicurezza e budget: i 7 criteri per scegliere il robot tagliaerba giusto ed evitare errori costosi.",
-        "eyebrow": "Guida completa · 2026",
+        "eyebrow": "Guida completa · 2027",
         "h1": "Come scegliere un robot tagliaerba senza sbagliare",
         "lead": "Un robot tagliaerba può restituirti decine di ore all'anno, ma solo se è adatto al tuo giardino. In questa guida trovi i sette criteri che contano davvero, nell'ordine in cui conviene valutarli.",
         "tldr": [
@@ -103,7 +103,7 @@ ARTICLES = [
 </ul>"""),
             ("s", "costi", "7. Il budget e i costi nel tempo", """
 <p>Il prezzo d'acquisto non è l'unica spesa: contano anche l'installazione, le lame di ricambio, eventuali accessori come il garage e, dopo alcune stagioni, la batteria. In compenso non ci sono carburante, olio e cinghie come nei tosaerba a scoppio, e la corrente consumata è poca.</p>
-<p>Abbiamo fatto i conti, fascia per fascia, nella guida <a href="/quanto-costa-robot-tagliaerba">Quanto costa un robot tagliaerba</a>. Se stai pensando di acquistare in questo periodo, leggi anche la <a href="/robot-tagliaerba-black-friday">guida al Black Friday 2026</a>.</p>"""),
+<p>Abbiamo fatto i conti, fascia per fascia, nella guida <a href="/quanto-costa-robot-tagliaerba">Quanto costa un robot tagliaerba</a>. Se stai pensando di acquistare in questo periodo, leggi anche la <a href="/robot-tagliaerba-black-friday">guida al Black Friday 2027</a>.</p>"""),
             ("s", "marche", "Le marche più diffuse in Italia", """
 <p>Su Amazon.it e nei negozi trovi robot tagliaerba di marchi storici del giardinaggio, come Husqvarna, Gardena, Stiga, Bosch e Worx, e di marchi più giovani che hanno puntato sui modelli senza filo, come Segway Navimow, Mammotion, Ecovacs e Dreame.</p>
 <p>La marca da sola non basta per scegliere: ogni produttore ha modelli d'ingresso e modelli di fascia alta. Conviene partire dalle caratteristiche del tuo giardino e poi confrontare i modelli che le soddisfano. Valuta anche la presenza di assistenza e ricambi in Italia.</p>"""),
@@ -135,12 +135,14 @@ ARTICLES = [
     # ------------------------------------------------------------------
     {
         "slug": "robot-tagliaerba-senza-filo",
+        "updated_iso": "2026-12-16",
+        "updated_it": "16 dicembre 2026",
         "short": "Robot senza filo",
         "card_title": "Robot tagliaerba senza filo",
         "card_text": "RTK, visione artificiale e LiDAR: come funzionano, pro e contro, e quando conviene davvero.",
-        "title": "Robot tagliaerba senza filo perimetrale: guida 2026",
+        "title": "Robot tagliaerba senza filo perimetrale: guida 2027",
         "desc": "RTK, visione artificiale o LiDAR: come funzionano i robot tagliaerba senza filo, pro e contro di ogni tecnologia e come scegliere quello giusto per il tuo giardino.",
-        "eyebrow": "Senza filo · Guida 2026",
+        "eyebrow": "Senza filo · Guida 2027",
         "h1": "Robot tagliaerba senza filo: come funzionano e quale scegliere",
         "lead": "Niente cavo da posare, confini disegnati dall'app e taglio a strisce ordinate. I robot senza filo sono la novità più richiesta degli ultimi anni: ecco come funzionano e quando sono davvero la scelta giusta.",
         "tldr": [
@@ -168,7 +170,7 @@ ARTICLES = [
 </ul>"""),
             ("s", "lidar", "LiDAR e sistemi ibridi", """
 <p>Il LiDAR misura le distanze con impulsi laser e costruisce una mappa tridimensionale dell'ambiente, come fanno i robot aspirapolvere più evoluti. Alcuni robot tagliaerba recenti lo usano da solo o insieme a RTK e telecamere.</p>
-<p>La tendenza del 2026 è proprio questa: <strong>combinare più tecnologie</strong> per compensare i limiti di ciascuna. Un sistema ibrido può usare l'RTK in campo aperto e affidarsi a telecamere o LiDAR sotto gli alberi.</p>
+<p>Alcuni modelli <strong>combinano più tecnologie</strong> per compensare i limiti di ciascuna. Un sistema ibrido può usare l'RTK in campo aperto e affidarsi a telecamere o LiDAR sotto gli alberi; le prestazioni dipendono dal modello e dalle condizioni del giardino.</p>
 """ + table(
                 ["Tecnologia", "Come si orienta", "Ideale per", "Attenzione a"],
                 [
@@ -231,9 +233,9 @@ ARTICLES = [
         "short": "Con filo o senza filo",
         "card_title": "Con filo o senza filo: quale conviene?",
         "card_text": "Installazione, precisione, prezzo e manutenzione a confronto, punto per punto.",
-        "title": "Robot tagliaerba con filo o senza filo? Confronto 2026",
+        "title": "Robot tagliaerba con filo o senza filo? Confronto 2027",
         "desc": "Robot tagliaerba con filo perimetrale o senza filo? Installazione, precisione, prezzo e manutenzione a confronto, per capire quale conviene al tuo giardino.",
-        "eyebrow": "Confronto · 2026",
+        "eyebrow": "Confronto · 2027",
         "h1": "Robot tagliaerba con filo o senza filo: quale conviene?",
         "lead": "È la domanda che si fanno quasi tutti prima di acquistare. La risposta dipende dal tuo giardino, dal tempo che vuoi dedicare all'installazione e dal budget: ecco il confronto completo.",
         "tldr": [
@@ -303,9 +305,9 @@ ARTICLES = [
         "short": "Piccoli giardini",
         "card_title": "Robot per piccoli giardini",
         "card_text": "Fino a 500 m²: passaggi stretti, rumore, antifurto e come non spendere più del necessario.",
-        "title": "Robot tagliaerba per piccoli giardini: guida 2026",
+        "title": "Robot tagliaerba per piccoli giardini: guida 2027",
         "desc": "Il robot tagliaerba giusto per giardini fino a 500 m²: superficie, passaggi stretti, rumore e antifurto. Consigli pratici e modelli da confrontare su Amazon.it.",
-        "eyebrow": "Fino a 500 m² · Guida 2026",
+        "eyebrow": "Fino a 500 m² · Guida 2027",
         "h1": "Robot tagliaerba per piccoli giardini: come sceglierlo",
         "lead": "Anche un prato di pochi metri quadrati chiede tempo ogni settimana. Un robot compatto lo tiene in ordine al posto tuo, in silenzio e senza sacchi d'erba da svuotare.",
         "tldr": [
@@ -362,7 +364,7 @@ ARTICLES = [
         "card_text": "Da 500 a 1.500 m²: Wi-Fi in giardino, ostacoli, sensore pioggia e gestione di più zone.",
         "title": "Robot tagliaerba per giardini medi (500–1.500 m²)",
         "desc": "Come scegliere un robot tagliaerba per giardini da 500 a 1.500 m²: superficie consigliata, Wi-Fi in giardino, ostacoli, sensore pioggia e gestione di più zone.",
-        "eyebrow": "Da 500 a 1.500 m² · Guida 2026",
+        "eyebrow": "Da 500 a 1.500 m² · Guida 2027",
         "h1": "Robot tagliaerba per giardini medi: guida alla scelta",
         "lead": "È la fascia più richiesta e quella con più scelta. Aiuole, alberi e zone d'ombra rendono questi giardini più complessi: ecco cosa conta davvero, da 500 a 1.500 m².",
         "tldr": [
@@ -418,9 +420,9 @@ ARTICLES = [
         "short": "Giardini grandi",
         "card_title": "Robot per giardini grandi",
         "card_text": "Oltre 1.500 m²: autonomia, trazione, rete mobile e quando conviene usare due robot.",
-        "title": "Robot tagliaerba per giardini grandi: guida 2026",
+        "title": "Robot tagliaerba per giardini grandi: guida 2027",
         "desc": "Robot tagliaerba per giardini oltre 1.500 m²: autonomia, larghezza di taglio, trazione integrale, rete mobile e senza filo RTK. Cosa serve e cosa evitare.",
-        "eyebrow": "Oltre 1.500 m² · Guida 2026",
+        "eyebrow": "Oltre 1.500 m² · Guida 2027",
         "h1": "Robot tagliaerba per giardini grandi: cosa serve oltre i 1.500 m²",
         "lead": "Sulle grandi superfici il robot lavora molte ore e deve gestire distanze, zone e terreni diversi. Ecco come scegliere un modello all'altezza, senza pagare funzioni che non userai.",
         "tldr": [
@@ -479,9 +481,9 @@ ARTICLES = [
         "short": "Terreni in pendenza",
         "card_title": "Robot per terreni in pendenza",
         "card_text": "Come misurare la pendenza, percentuale o gradi, e quando serve la trazione integrale.",
-        "title": "Robot tagliaerba per terreni in pendenza: guida 2026",
+        "title": "Robot tagliaerba per terreni in pendenza: guida 2027",
         "desc": "Robot tagliaerba per giardini in pendenza: come misurare la pendenza, differenza tra percentuale e gradi, trazione integrale e consigli per scegliere senza errori.",
-        "eyebrow": "Pendenze · Guida 2026",
+        "eyebrow": "Pendenze · Guida 2027",
         "h1": "Robot tagliaerba per terreni in pendenza: come misurare e cosa scegliere",
         "lead": "Le salite sono la prima causa di delusione con i robot tagliaerba. Con una misura fatta bene e il modello giusto, però, anche un giardino in collina si tiene in ordine.",
         "tldr": [
@@ -553,18 +555,20 @@ ARTICLES = [
     # ------------------------------------------------------------------
     {
         "slug": "quanto-costa-robot-tagliaerba",
+        "updated_iso": "2026-12-16",
+        "updated_it": "16 dicembre 2026",
         "short": "Quanto costa",
         "card_title": "Quanto costa un robot tagliaerba",
         "card_text": "Fasce di prezzo, costi nascosti, consumi elettrici e quando conviene rispetto al tosaerba.",
-        "title": "Quanto costa un robot tagliaerba? Prezzi e costi 2026",
-        "desc": "Quanto costa un robot tagliaerba nel 2026: fasce di prezzo, installazione, lame, batteria e consumi elettrici. Conviene rispetto al tosaerba? Facciamo i conti.",
-        "eyebrow": "Prezzi e costi · 2026",
+        "title": "Quanto costa un robot tagliaerba? Prezzi e costi 2027",
+        "desc": "Quanto costa un robot tagliaerba nel 2027: fasce di prezzo, installazione, lame, batteria e consumi elettrici. Conviene rispetto al tosaerba? Facciamo i conti.",
+        "eyebrow": "Prezzi e costi · 2027",
         "h1": "Quanto costa un robot tagliaerba: prezzo, installazione e costi nel tempo",
         "lead": "Il prezzo sull'etichetta è solo l'inizio. Ecco quanto si spende davvero per un robot tagliaerba, fascia per fascia, e come capire se conviene rispetto al tosaerba tradizionale.",
         "tldr": [
             "I prezzi vanno da qualche centinaio di euro a oltre duemila, in base a superficie e tecnologia.",
             "Al prezzo d'acquisto aggiungi installazione, lame, accessori e, dopo alcune stagioni, la batteria.",
-            "La corrente consumata costa in genere pochi euro all'anno.",
+            "La spesa elettrica dipende dal modello, dall'utilizzo e dalla tariffa applicata.",
             "Il risparmio più grande è il tempo: decine di ore all'anno.",
         ],
         "body": [
@@ -590,8 +594,8 @@ ARTICLES = [
   <li><strong>Manutenzione</strong>: alcuni rivenditori offrono un tagliando invernale a pagamento.</li>
 </ul>"""),
             ("s", "elettricita", "Quanta corrente consuma?", """
-<p>Poca. Facciamo un esempio con numeri tondi: se la batteria del robot ha una capacità di 100 Wh e viene ricaricata una volta al giorno per 200 giorni all'anno, il consumo è di circa 20 kWh. Con un costo dell'energia di 0,30 € al kWh, si spendono circa <strong>6 € all'anno</strong>.</p>
-<p>Anche raddoppiando o triplicando le ricariche, la spesa resta nell'ordine di poche decine di euro: molto meno del carburante di un tosaerba a scoppio. Per un calcolo preciso, controlla la capacità della batteria nella scheda del modello e il prezzo dell'energia nella tua bolletta.</p>"""),
+<p>Come esempio indicativo, 200 ricariche complete di una batteria da 100 Wh corrispondono a 20 kWh immessi nella batteria. Al prezzo ipotetico di 0,30 € al kWh sono <strong>6 €</strong>, prima delle perdite di ricarica e dei consumi della base.</p>
+<p>Il consumo effettivo dipende dal modello, dalle ore di lavoro e dalle condizioni del prato. Per stimare la spesa, usa il consumo dichiarato dal produttore o misura quello alla presa e moltiplica i kWh per il costo applicato nella tua bolletta.</p>"""),
             ("s", "conviene", "Conviene rispetto al tosaerba tradizionale?", """
 <p>Dal punto di vista economico puro, un tosaerba elettrico costa meno all'acquisto. Ma il conto cambia se dai un valore al tuo tempo:</p>
 <ul>
@@ -627,7 +631,7 @@ ARTICLES = [
             ("s", "risparmiare", "Come risparmiare sull'acquisto", """
 <ol>
   <li><strong>Compra fuori stagione</strong>: tra autunno e inverno la domanda cala e le promozioni sono più frequenti.</li>
-  <li><strong>Segui il Black Friday</strong>: è uno dei momenti migliori dell'anno. Leggi la <a href="/robot-tagliaerba-black-friday">guida al Black Friday 2026</a>.</li>
+  <li><strong>Segui il Black Friday</strong>: è uno dei momenti migliori dell'anno. Leggi la <a href="/robot-tagliaerba-black-friday">guida al Black Friday 2027</a>.</li>
   <li><strong>Valuta il modello dell'anno precedente</strong>: quando escono le novità, i modelli precedenti spesso scendono di prezzo.</li>
   <li><strong>Non sovradimensionare troppo</strong>: un margine del 20–30% basta, oltre paghi capacità che non usi.</li>
   <li><strong>Controlla venditore e garanzia</strong>: un prezzo più basso da un venditore poco affidabile può costare caro in caso di problemi.</li>
@@ -741,8 +745,8 @@ ARTICLES = [
         "card_title": "Manutenzione e rimessaggio invernale",
         "card_text": "Pulizia, lame, batteria e come riporre il robot in inverno per farlo durare di più.",
         "title": "Manutenzione robot tagliaerba e rimessaggio invernale",
-        "desc": "Come pulire il robot tagliaerba, quando cambiare le lame, come conservare la batteria e come fare il rimessaggio invernale passo passo. Guida pratica 2026.",
-        "eyebrow": "Manutenzione · Inverno 2026",
+        "desc": "Come pulire il robot tagliaerba, quando cambiare le lame, come conservare la batteria e come fare il rimessaggio invernale passo passo. Guida pratica 2027.",
+        "eyebrow": "Manutenzione · Inverno 2027",
         "h1": "Manutenzione del robot tagliaerba e rimessaggio invernale",
         "lead": "Pochi minuti di cura ogni settimana e un rimessaggio fatto bene a fine stagione allungano la vita del robot e della batteria. Ecco cosa fare, e quando.",
         "tldr": [
@@ -813,26 +817,28 @@ ARTICLES = [
     # ------------------------------------------------------------------
     {
         "slug": "robot-tagliaerba-black-friday",
-        "short": "Black Friday 2026",
-        "card_title": "Black Friday 2026: guida alle offerte",
+        "updated_iso": "2026-12-16",
+        "updated_it": "16 dicembre 2026",
+        "short": "Black Friday 2027",
+        "card_title": "Black Friday 2027: guida alle offerte",
         "card_text": "Date, come riconoscere uno sconto vero e cosa controllare prima di acquistare.",
-        "title": "Robot tagliaerba Black Friday 2026: guida alle offerte",
-        "desc": "Black Friday 2026 il 27 novembre: come riconoscere le offerte vere sui robot tagliaerba, cosa controllare prima di comprare su Amazon.it e i modelli da tenere d'occhio.",
-        "eyebrow": "Offerte · Novembre 2026",
-        "h1": "Robot tagliaerba al Black Friday 2026: come riconoscere le offerte vere",
-        "lead": "Il Black Friday 2026 cade venerdì 27 novembre. Per chi pensa a un robot tagliaerba è uno dei momenti migliori dell'anno per acquistare, a patto di saper distinguere uno sconto vero da uno solo apparente.",
+        "title": "Robot tagliaerba Black Friday 2027: guida alle offerte",
+        "desc": "Black Friday 2027 il 26 novembre: come riconoscere le offerte sui robot tagliaerba e cosa controllare prima di comprare su Amazon.it.",
+        "eyebrow": "Offerte · Novembre 2027",
+        "h1": "Robot tagliaerba al Black Friday 2027: come riconoscere le offerte vere",
+        "lead": "Il Black Friday 2027 cade venerdì 26 novembre. Se pensi a un robot tagliaerba, confronta le caratteristiche e verifica lo storico dei prezzi prima di valutare un'offerta.",
         "tldr": [
-            "Black Friday: venerdì 27 novembre 2026. Cyber Monday: lunedì 30 novembre.",
+            "Black Friday: venerdì 26 novembre 2027. Cyber Monday: lunedì 29 novembre.",
             "Le promozioni su Amazon.it di solito iniziano alcuni giorni prima.",
-            "Per legge, uno sconto deve fare riferimento al prezzo più basso dei 30 giorni precedenti.",
+            "Per gli annunci di riduzione del prezzo si applica, in generale, il riferimento al prezzo più basso dei 30 giorni precedenti, con alcune eccezioni.",
             "Scegli prima il modello giusto, poi aspetta l'offerta: non il contrario.",
         ],
         "body": [
-            ("s", "date", "Le date del Black Friday 2026", table(
+            ("s", "date", "Le date del Black Friday 2027", table(
                 ["Evento", "Data"],
                 [
-                    ["Black Friday", "Venerdì 27 novembre 2026"],
-                    ["Cyber Monday", "Lunedì 30 novembre 2026"],
+                    ["Black Friday", "Venerdì 26 novembre 2027"],
+                    ["Cyber Monday", "Lunedì 29 novembre 2027"],
                     ["Settimana del Black Friday", "I giorni precedenti, secondo il calendario annunciato da Amazon.it"],
                 ],
             ) + """
@@ -850,7 +856,7 @@ ARTICLES = [
                 "Un robot per ogni esigenza: apri la pagina Amazon per vedere prezzo e disponibilità aggiornati.",
             )),
             ("s", "sconti-veri", "Come riconoscere uno sconto vero", """
-<p>Dal 2023, in Italia, chi annuncia una riduzione di prezzo deve indicare come riferimento il <strong>prezzo più basso applicato nei 30 giorni precedenti</strong>. È una regola introdotta nel Codice del consumo con il recepimento della cosiddetta Direttiva Omnibus, e rende più difficile gonfiare il prezzo pochi giorni prima dello sconto.</p>
+<p>In Italia, chi annuncia una riduzione di prezzo indica in generale come riferimento il <strong>prezzo più basso applicato nei 30 giorni precedenti</strong>. La disciplina prevede anche casi particolari ed eccezioni: verifica le condizioni applicabili e il prezzo effettivo prima dell'acquisto.</p>
 <p>Oltre a questo, puoi difenderti così:</p>
 <ol>
   <li><strong>Controlla lo storico dei prezzi</strong> con uno dei servizi gratuiti che lo registrano per i prodotti Amazon.</li>
@@ -888,7 +894,7 @@ ARTICLES = [
         ],
         "faq_title": "Domande frequenti sul Black Friday",
         "faq": [
-            ("Quando inizia il Black Friday 2026 su Amazon?", "Il Black Friday è venerdì 27 novembre 2026 e il Cyber Monday lunedì 30 novembre. Le promozioni di Amazon.it di solito partono alcuni giorni prima: le date precise vengono annunciate da Amazon."),
+            ("Quando inizia il Black Friday 2027 su Amazon?", "Il Black Friday è venerdì 26 novembre 2027 e il Cyber Monday lunedì 29 novembre. Le date delle promozioni Amazon.it saranno annunciate dal venditore."),
             ("Conviene aspettare la primavera?", "In primavera la domanda è al massimo e gli sconti sono meno frequenti. Comprare a novembre ti permette di approfittare delle promozioni e di installare il robot con calma."),
             ("Le offerte durano poco?", "Alcune sì, altre restano attive per tutta la settimana del Black Friday. Il modo migliore per non farsi prendere dalla fretta è scegliere il modello in anticipo."),
             ("Posso restituire il robot se non va bene?", "Su Amazon.it valgono le condizioni di reso indicate nella pagina del prodotto e del venditore, spesso estese nel periodo natalizio. Come consumatore hai inoltre la garanzia legale di 24 mesi."),
@@ -935,6 +941,6 @@ HOME_FAQ = [
     ("Devo raccogliere l'erba tagliata?", "No. Il robot taglia spesso e poco alla volta (mulching): i frammenti d'erba sono molto piccoli, restano sul prato e si decompongono, restituendo nutrienti al terreno."),
     ("È sicuro con bambini e animali domestici?", "I robot hanno di norma sensori che fermano le lame se vengono sollevati o ribaltati, e molti rilevano gli urti. Resta buona regola tenere bambini e animali lontani mentre lavora e programmare il taglio di giorno, quando ricci e altri piccoli animali selvatici non sono attivi."),
     ("Si può rubare?", "Molti modelli si bloccano con un codice PIN, hanno un allarme se vengono sollevati e, nei modelli connessi, si possono localizzare dall'app. Alcuni hanno un modulo GPS o la rete mobile per seguirne la posizione: controlla nella scheda quali protezioni offre il modello che ti interessa."),
-    ("Quanto costa mantenerlo?", "Le spese principali sono le lame, da sostituire periodicamente per un taglio netto, e la batteria, che dopo alcune stagioni può perdere autonomia. Il consumo elettrico per la ricarica è in genere contenuto: pochi euro all'anno per molti giardini."),
+    ("Quanto costa mantenerlo?", "Considera le lame, la batteria, eventuali accessori e il consumo elettrico. La spesa per la ricarica dipende dal modello, dalle ore di lavoro e dalla tariffa dell'energia."),
     ("Cosa devo fare in inverno?", "Di solito si pulisce il robot, si ricarica la batteria e lo si ripone al riparo, all'asciutto e lontano dal gelo. Alcuni produttori consigliano di riporre anche la base di ricarica: segui le istruzioni del tuo modello."),
 ]

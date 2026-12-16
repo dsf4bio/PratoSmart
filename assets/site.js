@@ -113,7 +113,9 @@
     } catch (e) {
       return { ok: false, reason: "invalid" };
     }
-    if (url.protocol !== "https:" && url.protocol !== "http:") return { ok: false, reason: "invalid" };
+    if ((url.protocol !== "https:" && url.protocol !== "http:") || url.pathname === "/") {
+      return { ok: false, reason: "invalid" };
+    }
     if (url.protocol === "https:" && url.hostname.toLowerCase() === "link.amazon" && /^https:\/\/link\.amazon\//i.test(value)) {
       return { ok: true, href: url.href };
     }
@@ -146,6 +148,15 @@
 
   function getProductImages(product) {
     return [getSafeImageUrl(product.imageUrl)].filter(Boolean);
+  }
+
+  function isPublishedProduct(product) {
+    return Boolean(
+      product &&
+      String(product.title || "").trim() &&
+      checkAffiliateUrl(product.affiliateUrl).ok &&
+      getProductImages(product).length
+    );
   }
 
   /* ---------- Elementi di base (solo metodi DOM sicuri) ---------- */
@@ -528,7 +539,7 @@
     if (ids.length) {
       return ids.map(function (id) {
         return products.find(function (p) { return p.id === id; });
-      }).filter(Boolean);
+      }).filter(function (p) { return p && isPublishedProduct(p); });
     }
     const categories = splitList(el.dataset.category, "|");
     const budget = el.dataset.budget || "";
@@ -537,6 +548,7 @@
     const accessoryType = el.dataset.accessoryType || "";
     const robotsOnly = el.dataset.robots === "true";
     return products.filter(function (p) {
+      if (!isPublishedProduct(p)) return false;
       if (categories.length && categories.indexOf(p.category) < 0) return false;
       if (budget === "unknown" && String(p.budget || "").trim()) return false;
       if (budget && budget !== "unknown" && p.budget !== budget) return false;
@@ -664,9 +676,12 @@
   }
 
   function getPickProducts(body) {
-    return body.dataset.ids
+    const picks = body.dataset.ids
       ? filterProducts(body)
-      : products.filter(function (p) { return String(p.badge || "").trim(); });
+      : products.filter(function (p) {
+          return isPublishedProduct(p) && String(p.badge || "").trim();
+        });
+    return picks;
   }
 
   function createPickCard(product) {
@@ -736,7 +751,9 @@
     const need = answers.area;
     const needSlope = answers.slope;
 
-    const scored = products.filter(isRobot).map(function (p) {
+    const scored = products.filter(function (p) {
+      return isRobot(p) && p.autonomous !== false && isPublishedProduct(p);
+    }).map(function (p) {
       const s = getSpecs(p);
       const area = toPositiveNumber(s.area);
       const slope = toPositiveNumber(s.slope);
@@ -1043,9 +1060,7 @@
     const controls = document.getElementById("carousel-controls");
     const pauseBtn = document.getElementById("carousel-pause");
 
-    const items = products.filter(function (p) {
-      return checkAffiliateUrl(p.affiliateUrl).ok && getProductImages(p).length > 0;
-    });
+    const items = products.filter(isPublishedProduct);
 
     if (!items.length) {
       root.hidden = true;

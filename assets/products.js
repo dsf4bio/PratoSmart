@@ -300,15 +300,15 @@ const products = [
   },
   {
     id: "garage-protezioni-laterali",
-    title: "Garage per robot tagliaerba con protezioni laterali",
+    title: "Garage ECOVACS GOAT per O600 RTK, O800 RTK, O1200, A1600 e A3000",
     category: "Accessori",
     accessoryType: "garage",
     badge: "",
     tags: [],
-    description: "Struttura copri-base con protezioni laterali. Controlla dimensioni, ventilazione e istruzioni di installazione prima dell'acquisto.",
-    benefits: ["Protezioni laterali", "Copertura della base", "Misure da verificare"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    description: "Garage dichiarato compatibile con ECOVACS GOAT O600 RTK, O800 RTK, O1200 RTK/LiDAR Pro, A1600 RTK/LiDAR Pro e A3000 LiDAR/LiDAR Pro. La struttura è progettata per resistere agli agenti atmosferici ed è descritta come semplice da installare e pulire.",
+    benefits: ["Compatibile con ECOVACS GOAT", "Struttura per esterni", "Facile da pulire"],
+    affiliateUrl: "https://link.amazon/B00THHSCA",
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61EzxqeIg9L._AC_SL1500_.jpg"
   },
   {
     id: "garage-legno",
@@ -336,15 +336,15 @@ const products = [
   },
   {
     id: "lame-con-viti",
-    title: "Set di lame con viti per robot tagliaerba",
+    title: "36 lame in titanio con viti per robot tagliaerba MOVA",
     category: "Accessori",
     accessoryType: "lame",
     badge: "",
     tags: [],
-    description: "Set di ricambio che può includere le viti di fissaggio: controlla il contenuto della confezione e la compatibilità prima dell'acquisto.",
-    benefits: ["Lame e viti", "Contenuto da verificare", "Compatibilità da controllare"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    description: "Set da 36 lame in acciaio inox SUS 420J2 da 0,9 mm con rivestimento in titanio, 36 viti e scatola porta-accessori. Dichiarato compatibile con MOVA 600, 600 Kit, 1000, LiDAX Ultra e Navax AWD; accessorio non originale.",
+    benefits: ["36 lame e 36 viti", "Acciaio SUS 420J2 al titanio", "Scatola di conservazione inclusa"],
+    affiliateUrl: "https://link.amazon/B08uEKrpn",
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/715UwBKGkfL._AC_SL1500_.jpg"
   },
   {
     id: "disco-lame",

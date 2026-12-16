@@ -287,16 +287,16 @@ const products = [
     imageUrl: "INSERISCI_URL_IMMAGINE"
   },
   {
-    id: "garage-tetto-apribile",
-    title: "Garage per robot tagliaerba con tetto apribile",
+    id: "garage-ecovacs-goat",
+    title: "Garage ECOVACS GOAT per O600, O800, O1200, A1600 e A3000",
     category: "Accessori",
     accessoryType: "garage",
     badge: "",
     tags: [],
-    description: "Copertura con tetto apribile per facilitare l'accesso al robot e alla base. Verifica ingombri, apertura e compatibilità con il tuo modello.",
-    benefits: ["Tetto apribile", "Accesso alla base", "Misure da verificare"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
+    description: "Garage ECOVACS GOAT dichiarato compatibile con O600 RTK, O800 RTK, O1200 RTK/LiDAR Pro, A1600 RTK/LiDAR Pro e A3000 LiDAR/LiDAR Pro. Progettato per l'uso esterno, con struttura resistente agli agenti atmosferici e facile da installare e pulire.",
+    benefits: ["Compatibile con modelli ECOVACS GOAT", "Struttura per esterni", "Installazione semplice"],
+    affiliateUrl: "https://link.amazon/B00Eoo9dp",
+    imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71In2m9-reL._AC_SL1500_.jpg"
   },
   {
     id: "garage-protezioni-laterali",

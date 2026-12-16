@@ -25,9 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 SITE_NAME = "PratoSmart"
 SITE_URL = "https://pratosmart.vercel.app"  # dominio pubblico dichiarato dal repository
-UPDATED_ISO = "2026-10-26"
-UPDATED_IT = "26 ottobre 2026"
-ASSET_VERSION = "20261216g"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
+ASSET_VERSION = "20261216j"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
 
 ARTICLE_BY_SLUG = {a["slug"]: a for a in ARTICLES}
 GROUP_OF = {slug: name for name, slugs in GROUPS for slug in slugs}
@@ -185,6 +183,11 @@ def footer():
             <!-- ✏️ Puoi sostituire questo indirizzo con il tuo link affiliato alla home di Amazon.it -->
             <li><a href="https://www.amazon.it/" target="_blank" rel="sponsored nofollow noopener noreferrer">Amazon.it</a></li>
           </ul>
+          <h3 class="footer-title">Altri siti</h3>
+          <ul class="footer-links">
+            <li><a href="https://topdieci.click/">TopDieci</a></li>
+            <li><a href="https://www.lunaria.click/">Lunaria</a></li>
+          </ul>
         </div>
       </div>
 
@@ -263,7 +266,7 @@ def page(*, slug, title, desc, body, schemas=(), active=None, noindex=False,
         seo.append('<base href="/">')
     if noindex:
         seo.append('<meta name="robots" content="noindex, follow">')
-    if url:
+    if url and not noindex:
         seo.append(f'<link rel="canonical" href="{url}">')
         seo.append(f'<meta property="og:url" content="{url}">')
         seo.append(f'<link rel="alternate" hreflang="it" href="{url}">')
@@ -285,9 +288,7 @@ def page(*, slug, title, desc, body, schemas=(), active=None, noindex=False,
   <meta property="og:site_name" content="{SITE_NAME}">
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(desc)}">
-  <!-- Inserisci qui, quando disponibile, un'immagine sociale reale 1200×630 px:
-       <meta property="og:image" content="https://..."> -->
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" href="{FAVICON}">
   <link rel="stylesheet" href="/assets/style.css?v={ASSET_VERSION}">
   {schema_html}
@@ -436,7 +437,7 @@ def build_home():
 
           <div class="hero-content">
             <p class="eyebrow">PratoSmart · La cultura del prato intelligente</p>
-            <h1 id="hero-title">Il robot giusto.<br><em>Il prato, al meglio.</em></h1>
+            <h1 id="hero-title">Il robot tagliaerba giusto.<br><em>Il prato, al meglio.</em></h1>
             <p class="hero-lead">Una scelta più semplice per il tuo giardino. Confronta robot e tecnologie, trova la superficie giusta e scopri cosa conta davvero prima dell’acquisto.</p>
             <div class="hero-actions">
               <a class="btn btn-cta" href="#quiz">Trova il tuo robot {ARROW}</a>
@@ -511,6 +512,21 @@ def build_home():
             </div>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <section class="article-section" aria-labelledby="scelta-rapida-title">
+      <div class="container">
+        <div class="prose">
+          <h2 id="scelta-rapida-title">Come scegliere un robot tagliaerba</h2>
+          <p>Misura la superficie del prato e la pendenza massima, poi considera ostacoli, passaggi stretti e zone separate. La capacità dichiarata dal produttore può riferirsi a condizioni ideali: lascia un margine per i giardini complessi.</p>
+          <ul>
+            <li><strong>Con filo perimetrale:</strong> richiede la posa del cavo; può essere una soluzione pratica nei giardini con copertura satellitare difficile.</li>
+            <li><strong>Senza filo:</strong> i confini sono virtuali; a seconda del modello servono segnale satellitare, telecamere o altri sensori. Controlla i requisiti del produttore.</li>
+            <li><strong>Terreni in pendenza:</strong> confronta la pendenza del punto più ripido con il limite del modello, senza confondere gradi e percentuale.</li>
+          </ul>
+          <p>Approfondisci il <a href="/filo-perimetrale-o-senza-filo">confronto tra filo e senza filo</a>, la <a href="/robot-tagliaerba-pendenza">guida alle pendenze</a> e i <a href="/quanto-costa-robot-tagliaerba">costi di acquisto e manutenzione</a>.</p>
+        </div>
       </div>
     </section>
 
@@ -622,7 +638,7 @@ def build_home():
           <div>
             <p class="eyebrow">La selezione</p>
             <h2 class="section-title" id="catalog-title">Robot tagliaerba e accessori</h2>
-            <p class="updated-note">Selezione aggiornata il <span data-catalog-date>{UPDATED_IT}</span></p>
+            <p class="updated-note">Selezione aggiornata il <span data-catalog-date>16 dicembre 2026</span></p>
           </div>
           <p class="section-intro">Apri “Scopri di più” per caratteristiche, pregi e limiti, poi verifica prezzo e disponibilità aggiornati su Amazon.it.</p>
         </div>
@@ -706,7 +722,7 @@ def build_home():
     ]
     return page(
         slug="",
-        title="Robot tagliaerba 2026: confronto, guide e quiz | PratoSmart",
+        title="Robot tagliaerba 2027: confronto, guide e quiz | PratoSmart",
         desc="Trova il robot tagliaerba giusto per il tuo giardino: quiz in 30 secondi, confronto tra modelli con e senza filo, guide pratiche e link diretti ad Amazon.it.",
         body=body,
         schemas=schemas,
@@ -760,7 +776,14 @@ def build_article(a):
                   if first_block else "")
     related = "".join(article_card(ARTICLE_BY_SLUG[s]) for s in a["related"])
 
-    body = f'''    <div class="container">
+    modified_iso = a.get("updated_iso")
+    modified_it = a.get("updated_it")
+    modified_label = (
+        f'          <span>Aggiornato il <time datetime="{esc(modified_iso)}">{esc(modified_it)}</time></span>\n'
+        if modified_iso and modified_it else ""
+    )
+    body = f'''    <article>
+    <div class="container">
       <nav class="breadcrumb" aria-label="Percorso">
         <ol>
           <li><a href="/">Home</a></li>
@@ -774,7 +797,7 @@ def build_article(a):
         <h1>{a["h1"]}</h1>
         <p class="article-lead">{a["lead"]}</p>
         <p class="article-meta">
-          <span>Aggiornato il <time datetime="{UPDATED_ISO}">{UPDATED_IT}</time></span>
+{modified_label}\
           <span>Lettura: {reading_minutes(a)} min</span>
           <span>A cura di PratoSmart</span>
         </p>
@@ -812,7 +835,8 @@ def build_article(a):
       </div>
     </section>
 
-{cta_band()}'''
+{cta_band()}
+    </article>'''
 
     article_schema = {
         "@context": "https://schema.org",
@@ -820,10 +844,9 @@ def build_article(a):
         "headline": a["h1"],
         "description": a["desc"],
         "inLanguage": "it-IT",
-        "datePublished": UPDATED_ISO,
-        "dateModified": UPDATED_ISO,
         "author": {"@type": "Organization", "name": SITE_NAME},
         "publisher": {"@type": "Organization", "name": SITE_NAME},
+        **({"dateModified": modified_iso} if modified_iso else {}),
         **({"mainEntityOfPage": SITE_URL + path_of(a["slug"])} if SITE_URL else {}),
     }
     return page(
@@ -861,7 +884,7 @@ def build_hub():
         </ol>
       </nav>
       <header class="article-hero">
-        <p class="eyebrow">Guide · Aggiornate a {UPDATED_IT.split(" ", 1)[1]}</p>
+        <p class="eyebrow">Guide pratiche · Scelta, installazione e cura</p>
         <h1>Guide ai robot tagliaerba</h1>
         <p class="article-lead">Come scegliere, quanto spendere, come installare e come far durare il tuo robot tagliaerba. Guide pratiche, scritte per chi vuole decidere con le idee chiare.</p>
         <div class="article-actions">
@@ -877,7 +900,7 @@ def build_hub():
 
     return page(
         slug="guide",
-        title="Guide ai robot tagliaerba 2026: scelta, costi, installazione",
+        title="Guide ai robot tagliaerba 2027: scelta, costi, installazione",
         desc="Tutte le guide di PratoSmart sui robot tagliaerba: come scegliere, con o senza filo, giardini piccoli e grandi, pendenze, prezzi, installazione e manutenzione.",
         body=body,
         schemas=[breadcrumb_schema([("Home", ""), ("Guide", "guide")])],
@@ -990,7 +1013,7 @@ def build_privacy():
           </ul>
 
           <h2>3. Foto dei prodotti e link affiliati Amazon</h2>
-          <p>Le foto dei prodotti sono caricate direttamente dai server di Amazon: per mostrarle, il tuo browser comunica ad Amazon il tuo indirizzo IP e i dati tecnici della richiesta.</p>
+          <p>Le foto dei prodotti sono caricate da server esterni, tra cui Amazon, Mammotion e Webshopapp. Per visualizzarle, il browser comunica al server che ospita ciascuna immagine l'indirizzo IP e i dati tecnici della richiesta.</p>
           <p>PratoSmart partecipa al Programma Affiliazione Amazon EU, un programma di affiliazione che consente ai siti di percepire una commissione pubblicitaria pubblicizzando e fornendo link al sito Amazon.it. In qualità di Affiliato Amazon, il titolare riceve un guadagno dagli acquisti idonei.</p>
           <p>Quando clicchi su “Verifica disponibilità” vieni portato su Amazon.it. Da quel momento i tuoi dati sono trattati da Amazon come titolare autonomo, secondo l'<a href="https://www.amazon.it/gp/help/customer/display.html?nodeId=201909010" target="_blank" rel="noopener noreferrer">Informativa sulla privacy di Amazon.it</a>. Come previsto dal Programma Affiliazione, ti informiamo che terze parti, inclusa Amazon, possono mostrare contenuti, raccogliere informazioni direttamente dai visitatori e installare o riconoscere cookie sui loro browser, ad esempio per attribuire un acquisto al link da cui proviene. Da Amazon riceviamo soltanto report aggregati sulle vendite, che non permettono di identificarti.</p>
 
@@ -1000,7 +1023,7 @@ def build_privacy():
           <h2>5. Chi può ricevere i dati</h2>
           <ul>
             <li>Vercel Inc., fornitore di hosting, che agisce come responsabile del trattamento (art. 28 GDPR).</li>
-            <li>Amazon, come titolare autonomo, per le foto dei prodotti e per tutto ciò che avviene su Amazon.it.</li>
+            <li>I fornitori che ospitano le immagini, per le richieste di immagini; Amazon anche per ciò che avviene su Amazon.it.</li>
           </ul>
           <p>I dati non vengono venduti né usati per profilazione o pubblicità.</p>
 
@@ -1061,7 +1084,7 @@ def build_cookie():
               </tbody>
             </table>
           </div>
-          <p>Il sito non utilizza cookie di terze parti, strumenti di analisi, pixel pubblicitari o pulsanti social. Le foto dei prodotti sono caricate dai server di Amazon senza l'uso di cookie.</p>
+          <p>Il sito non integra strumenti di analisi, pixel pubblicitari o pulsanti social. Le foto dei prodotti sono caricate anche da server esterni: queste richieste comunicano ai rispettivi fornitori l'indirizzo IP e dati tecnici, come descritto nell'<a href="/privacy">informativa sulla privacy</a>.</p>
 
           <h2>Quando clicchi su un prodotto</h2>
           <p>Il pulsante “Verifica disponibilità” ti porta su Amazon.it tramite un link di affiliazione. Su Amazon.it vengono usati i cookie di Amazon, anche per attribuire l'eventuale acquisto al nostro link, secondo l'<a href="https://www.amazon.it/gp/help/customer/display.html?nodeId=201890250" target="_blank" rel="noopener noreferrer">Informativa su cookie e pubblicità di Amazon</a>. Puoi gestire le tue preferenze direttamente su Amazon.it.</p>
@@ -1121,11 +1144,11 @@ def build_404():
 
 def build_sitemap():
     base = SITE_URL or "https://IL-TUO-DOMINIO.it"
-    pages = [("", "1.0"), ("guide", "0.8")] + [(a["slug"], "0.8") for a in ARTICLES] + \
-            [("chi-siamo", "0.4"), ("privacy", "0.2"), ("cookie-policy", "0.2")]
+    pages = ["", "guide"] + [a["slug"] for a in ARTICLES] + \
+            ["chi-siamo", "privacy", "cookie-policy"]
     urls = "".join(
-        f"\n  <url>\n    <loc>{base}{path_of(slug)}</loc>\n    <lastmod>{UPDATED_ISO}</lastmod>\n    <priority>{prio}</priority>\n  </url>"
-        for slug, prio in pages
+        f"\n  <url>\n    <loc>{base}{path_of(slug)}</loc>\n  </url>"
+        for slug in pages
     )
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}\n</urlset>\n'
 

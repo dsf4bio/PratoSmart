@@ -39,6 +39,7 @@
       Lascia null o "" i dati che non conosci: non vengono mostrati.
       Superficie e pendenza rendono il quiz molto più preciso.
    - accessoryType → per accessori: "garage", "lame" o "filo".
+   - autonomous   → false per macchine radiocomandate, escluse dai risultati del quiz.
    - tags         → parole chiave facoltative per comparire in guide specifiche:
                       "pendenza" → compare nella guida ai terreni in pendenza
    - description  → descrizione (toni prudenti). Nella scheda se ne vedono le prime
@@ -75,6 +76,7 @@ const products = [
   },
   {
     id: "robot-app-piccoli",
+    autonomous: false,
     title: "Robot tosaerba telecomandato 4x4, Smart Mower ibrido olio-elettrico, fino a 600 m²",
     category: "Giardini piccoli",
     badge: "Fino a 600 m²",
@@ -139,6 +141,7 @@ const products = [
   },
   {
     id: "robot-sensore-pioggia-medi",
+    autonomous: false,
     title: "VARDEN VDR LM080 – Trinciaerba cingolata radiocomandata, 13 CV, taglio 80 cm",
     category: "Giardini grandi",
     badge: "Trinciaerba professionale",
@@ -172,11 +175,12 @@ const products = [
   },
   {
     id: "robot-4wd-grandi",
+    autonomous: false,
     title: "AIWEIYA Robot Tosaerba Telecomandato 4x4 su Cingoli",
     category: "Giardini grandi",
     badge: "Terreni accidentati",
     budget: "",
-    specs: { area: null, slope: 45, navigation: "Telecomando, trazione 4x4 cingoli", connectivity: "Telecomando", noise: null, cutHeight: "" },
+    specs: { area: null, slope: null, navigation: "Telecomando, trazione 4x4 cingoli", connectivity: "Telecomando", noise: null, cutHeight: "" },
     tags: ["pendenza"],
     asin: "B0G3ZMW75D",
     description: "Macchina telecomandata per terreni accidentati, scarpate, pascoli e vegetazione folta. Usata con trazione 4x4 su cingoli e sistema ibrido benzina-elettrico, non è un robot domestico autonomo.",
@@ -263,30 +267,6 @@ const products = [
     imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81MyTs13BfL._AC_SL1500_.jpg"
   },
   {
-    id: "lame-ricambio",
-    title: "Set di lame standard per robot tagliaerba",
-    category: "Accessori",
-    accessoryType: "lame",
-    badge: "",
-    tags: [],
-    description: "Lame di ricambio per la manutenzione periodica del robot. Controlla forma, fori e compatibilità indicata nella scheda prima di ordinarle.",
-    benefits: ["Ricambio standard", "Verifica fori e misura", "Compatibilità da controllare"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
-  },
-  {
-    id: "kit-filo-perimetrale",
-    title: "Filo perimetrale standard per robot tagliaerba",
-    category: "Accessori",
-    accessoryType: "filo",
-    badge: "",
-    tags: [],
-    description: "Cavo per delimitare o ampliare l'area di lavoro dei robot con filo perimetrale. Verifica diametro, lunghezza e compatibilità con la centralina.",
-    benefits: ["Perimetro o ampliamento", "Verifica il diametro", "Compatibilità da controllare"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
-  },
-  {
     id: "garage-ecovacs-goat",
     title: "Garage ECOVACS GOAT per O600, O800, O1200, A1600 e A3000",
     category: "Accessori",
@@ -346,42 +326,6 @@ const products = [
     affiliateUrl: "https://link.amazon/B08uEKrpn",
     imageUrl: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/715UwBKGkfL._AC_SL1500_.jpg"
   },
-  {
-    id: "disco-lame",
-    title: "Disco portalame di ricambio per robot tagliaerba",
-    category: "Accessori",
-    accessoryType: "lame",
-    badge: "",
-    tags: [],
-    description: "Disco portalame di ricambio per i modelli che utilizzano questo componente. Verifica forma, attacco e compatibilità specifica.",
-    benefits: ["Disco portalame", "Controlla l'attacco", "Per modelli compatibili"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
-  },
-  {
-    id: "filo-perimetrale-rinforzato",
-    title: "Filo perimetrale rinforzato per robot tagliaerba",
-    category: "Accessori",
-    accessoryType: "filo",
-    badge: "",
-    tags: [],
-    description: "Cavo perimetrale presentato come versione rinforzata. Controlla sezione, lunghezza e compatibilità con il tuo robot prima della posa.",
-    benefits: ["Versione rinforzata", "Sezione da verificare", "Compatibilità da controllare"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
-  },
-  {
-    id: "filo-perimetrale-kit-riparazione",
-    title: "Kit di riparazione e giunzione per filo perimetrale",
-    category: "Accessori",
-    accessoryType: "filo",
-    badge: "",
-    tags: [],
-    description: "Kit per riparare o collegare tratti di filo perimetrale. Verifica il tipo di connettore richiesto dalla centralina e il contenuto della confezione.",
-    benefits: ["Riparazione del cavo", "Giunzioni da verificare", "Compatibilità centralina"],
-    affiliateUrl: "INSERISCI_LINK_AMAZON_CON_TAG_pratosmart-21",
-    imageUrl: "INSERISCI_URL_IMMAGINE"
-  }
 ];
 
 /* ================================================================
@@ -391,11 +335,11 @@ const SITE_CONFIG = {
   // Dati del titolare per privacy e cookie policy (obbligatori per il GDPR)
   ownerName: "",                     // es. "Mario Rossi (PratoSmart)"
   ownerEmail: "",                    // es. "pratosmart.privacy@gmail.com"
-  policyUpdated: "26 ottobre 2026",  // data dell'ultimo aggiornamento delle informative
-  cookieNoticeVersion: "2026-10-26", // cambiala se modifichi l'avviso: il banner ricomparirà a tutti
+  policyUpdated: "16 dicembre 2026",  // data dell'ultimo aggiornamento delle informative
+  cookieNoticeVersion: "2026-12-16", // cambiala se modifichi l'avviso: il banner ricomparirà a tutti
 
   // Data mostrata sopra il catalogo: aggiornala quando cambi i prodotti
-  catalogUpdated: "14 dicembre 2026",
+  catalogUpdated: "16 dicembre 2026",
 
   // Riquadro "Chi cura PratoSmart": compare solo se compili authorName
   authorName: "",                    // es. "Mario Rossi"
@@ -404,9 +348,9 @@ const SITE_CONFIG = {
   // Messaggio stagionale nella barra in alto, mostrato solo tra start e end (formato AAAA-MM-GG).
   // Usa date reali: niente finti conti alla rovescia, vietati dal Programma Affiliazione.
   seasonal: {
-    start: "2026-11-01",
-    end: "2026-12-01",
-    text: "Black Friday 2026",
+    start: "2027-11-01",
+    end: "2027-12-01",
+    text: "Black Friday 2027",
     linkText: "come riconoscere le offerte vere sui robot tagliaerba",
     href: "robot-tagliaerba-black-friday.html"
   }

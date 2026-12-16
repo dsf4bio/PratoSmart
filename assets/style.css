@@ -2030,6 +2030,7 @@ section[id], footer[id], h2[id] { scroll-margin-top: 96px; }
   display: grid;
   gap: 2px;
 }
+.footer-links + .footer-title { margin-top: 20px; }
 .footer-links a {
   display: inline-flex;
   align-items: center;

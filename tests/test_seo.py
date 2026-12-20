@@ -64,11 +64,11 @@ class SeoTests(unittest.TestCase):
         seen_locations = set()
         for item in urls:
             location = item.findtext("{*}loc")
-            self.assertTrue(location.startswith("https://pratosmart.vercel.app/"))
+            self.assertTrue(location.startswith("https://pratosmart.eu/"))
             self.assertNotIn(location, seen_locations)
             seen_locations.add(location)
             self.assertIsNone(item.find("{*}lastmod"))
-            path = location.removeprefix("https://pratosmart.vercel.app/")
+            path = location.removeprefix("https://pratosmart.eu/")
             page = parse_page(path or "index.html")
             self.assertEqual(page.canonicals, [location])
             self.assertFalse(any("noindex" in value for value in page.robots))

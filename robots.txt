@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pratosmart.vercel.app/sitemap.xml
+Sitemap: https://pratosmart.eu/sitemap.xml

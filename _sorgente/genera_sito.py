@@ -24,7 +24,7 @@ from guide import ARTICLES, GROUPS, HOME_FAQ, HOME_FEATURED  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 SITE_NAME = "PratoSmart"
-SITE_URL = "https://pratosmart.vercel.app"  # dominio pubblico dichiarato dal repository
+SITE_URL = "https://pratosmart.eu"  # dominio pubblico
 ASSET_VERSION = "20261216j"    # cambialo quando modifichi CSS o JS, per aggiornare la cache
 
 ARTICLE_BY_SLUG = {a["slug"]: a for a in ARTICLES}

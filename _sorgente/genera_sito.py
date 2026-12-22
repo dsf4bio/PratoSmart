@@ -290,6 +290,8 @@ def page(*, slug, title, desc, body, schemas=(), active=None, noindex=False,
   <meta property="og:description" content="{esc(desc)}">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="{FAVICON}">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/assets/style.css?v={ASSET_VERSION}">
   {schema_html}
 </head>
